@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.qq1299077789.klerplombokplugin
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
